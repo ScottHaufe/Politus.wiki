@@ -1,4 +1,5 @@
 Welcome to the Politus wiki!
+
 Abstract:
 We attempt to determine the probability of an Earth-like clone planet with similar properties as the Earth with the assumption that such a planet would have a high probability of life formation. Using variables that the Earth possesses, which include; being within a spiral galaxy, being in the galactic habitable zone, solitary G-type star, Solar system with large Jupiter type planet, planet that is within 20% of Earth’s size and location within the solar system habitable zone with a similar orbit, a large moon and a magnetosphere. Using these requirements, the known universe would have 11 billion such Earth-like clones whereas each spiral galaxy would have approximately 1.12 such planets. Thus, the probability of Earth-like clone planets in the Universe is high but on a galactic scale, these numbers are quite low.
 Introduction:
